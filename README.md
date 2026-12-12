@@ -9,4 +9,5 @@ The voice is computer generated.
 - رنگ و روشنی سے علاج (`rang-o-roshni-se-ilaj/`), 230 chapters
 - قلندر شعور (`qalandar-shaoor/`), 114 chapters
 - آوازِ دوست (`awaz-e-dost/`), 67 chapters
+- قوس و قزح (`qaus-o-qazah/`), 25 chapters
 - جنت کی سیر (`jannat-ki-sair/`), 37 chapters
