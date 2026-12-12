@@ -11,3 +11,4 @@ The voice is computer generated.
 - آوازِ دوست (`awaz-e-dost/`), 67 chapters
 - قوس و قزح (`qaus-o-qazah/`), 25 chapters
 - جنت کی سیر (`jannat-ki-sair/`), 37 chapters
+- روحانی نماز (`roohani-namaz/`), 174 chapters
