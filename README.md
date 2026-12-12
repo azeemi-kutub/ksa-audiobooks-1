@@ -13,3 +13,4 @@ The voice is computer generated.
 - جنت کی سیر (`jannat-ki-sair/`), 37 chapters
 - روحانی نماز (`roohani-namaz/`), 174 chapters
 - محمد الرسول اللہ ﷺ جلد اول (`muhammad-rasool-allah-1/`), 31 chapters
+- محمد الرسول اللہ ﷺ جلد دوم (`muhammad-rasool-allah-2/`), 47 chapters
