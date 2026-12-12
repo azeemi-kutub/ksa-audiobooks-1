@@ -6,4 +6,5 @@ The voice is computer generated.
 - مراقبہ (`muraqaba/`), 96 chapters
 - آگہی (`aagahi/`), 129 chapters
 - نظریۂ رنگ و نور (`nazariya-e-rang-o-noor/`), 36 chapters
+- رنگ و روشنی سے علاج (`rang-o-roshni-se-ilaj/`), 230 chapters
 - جنت کی سیر (`jannat-ki-sair/`), 37 chapters
