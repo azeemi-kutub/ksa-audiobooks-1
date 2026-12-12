@@ -15,3 +15,4 @@ The voice is computer generated.
 - محمد الرسول اللہ ﷺ جلد اول (`muhammad-rasool-allah-1/`), 31 chapters
 - محمد الرسول اللہ ﷺ جلد دوم (`muhammad-rasool-allah-2/`), 47 chapters
 - محمد الرسول اللہ ﷺ جلد سوم (`muhammad-rasool-allah-3/`), 208 chapters
+- روحانی ڈاک جلد دوم (`roohani-daak-2/`), 37 chapters
