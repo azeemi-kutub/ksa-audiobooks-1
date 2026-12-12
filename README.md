@@ -12,3 +12,4 @@ The voice is computer generated.
 - قوس و قزح (`qaus-o-qazah/`), 25 chapters
 - جنت کی سیر (`jannat-ki-sair/`), 37 chapters
 - روحانی نماز (`roohani-namaz/`), 174 chapters
+- محمد الرسول اللہ ﷺ جلد اول (`muhammad-rasool-allah-1/`), 31 chapters
