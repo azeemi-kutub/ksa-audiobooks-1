@@ -4,4 +4,5 @@ Chapter audio for [Azeemi Kutub](https://azeemi-kutub.github.io/), where the boo
 The voice is computer generated.
 
 - مراقبہ (`muraqaba/`), 96 chapters
+- آگہی (`aagahi/`), 129 chapters
 - جنت کی سیر (`jannat-ki-sair/`), 37 chapters
