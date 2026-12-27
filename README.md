@@ -17,3 +17,4 @@ The voice is computer generated.
 - محمد الرسول اللہ ﷺ جلد سوم (`muhammad-rasool-allah-3/`), 208 chapters
 - روحانی ڈاک جلد دوم (`roohani-daak-2/`), 37 chapters
 - بچوں کے قلندر بابا اولیاءؒ (`bachon-ke-qalandar-baba-auliya/`), 18 chapters
+- حضرت آدم علیہ السلام (`hazrat-adam/`), 1 chapters
